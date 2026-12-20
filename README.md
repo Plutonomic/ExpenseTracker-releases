@@ -8,7 +8,3 @@ Android asks once to allow installs from your browser.
 Your data stays on your phone. Updates install over the old version and keep it.
 The app can check for updates itself: **Settings → App updates**.
 
-| File | Use |
-|---|---|
-| `ExpenseTracker-x.y.z.apk` | Install directly on a phone |
-| `ExpenseTracker-x.y.z.aab` | Android App Bundle (for Play Console) |

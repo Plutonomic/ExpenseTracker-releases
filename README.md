@@ -1,10 +1,7 @@
-# Expense Tracker: downloads
+# Expense Tracker: moved
 
-This repository only holds the Android app's release files.
+Downloads and updates now live in the main repository:
 
-**Install or update:** open [the latest release](https://github.com/Plutonomic/ExpenseTracker-releases/releases/latest) on your phone and download the `.apk`.
-Android asks once to allow installs from your browser.
+**https://github.com/Plutonomic/ExpenseTracker/releases/latest**
 
-Your data stays on your phone. Updates install over the old version and keep it.
-The app can check for updates itself: **Settings → App updates**.
-
+This repository is archived. Phones on version 1.2.0 or older will get 1.2.1 from here, which switches their update check to the main repository.
